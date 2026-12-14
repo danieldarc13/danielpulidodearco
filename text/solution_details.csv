@@ -1,0 +1,273 @@
+﻿solution_id,section,en,fr,es
+localization-automation,flow,Project intake,Entrée du projet,Recepción de proyectos
+localization-automation,flow,Project coordination,Coordination,Coordinación del proyecto
+localization-automation,flow,Resource allocation,Affectation des ressources,Asignación de recursos
+localization-automation,flow,Operational tracking,Suivi opérationnel,Seguimiento operativo
+localization-automation,flow,Status & reporting,Statut et rapports,Estados y reportes
+localization-automation,contribution,Designed and developed interconnected Power Automate workflows and shared tracking/configuration layers.,Conception et développement de flux Power Automate interconnectés et de couches partagées de suivi et de configuration.,Diseñé y desarrollé flujos interconectados de Power Automate y capas compartidas de seguimiento y configuración.
+localization-automation,contribution,"Built reusable orchestration patterns, including master/child flows for resource assignment.","Création de modèles d’orchestration réutilisables, dont des flux maître/enfant pour l’affectation des ressources.","Creé patrones reutilizables de orquestación, incluidos flujos maestro/hijo para la asignación de recursos."
+localization-automation,contribution,Integrated Microsoft 365 services with a translation-management platform and other operational systems.,Intégration des services Microsoft 365 avec une plateforme de gestion de traduction et d’autres systèmes opérationnels.,Integré servicios de Microsoft 365 con una plataforma de gestión de traducción y otros sistemas operativos.
+localization-automation,contribution,"Designed availability-aware assignment logic, centralized tracking, reporting, and knowledge-transfer material.","Conception de la logique d’affectation tenant compte des disponibilités, du suivi centralisé, des rapports et du transfert de connaissances.","Diseñé lógica de asignación basada en disponibilidad, seguimiento centralizado, reportes y material de transferencia de conocimiento."
+localization-automation,highlights,Multi-solution architecture rather than isolated flows.,Architecture multi-solutions plutôt que flux isolés.,Arquitectura de múltiples soluciones en lugar de flujos aislados.
+localization-automation,highlights,Reusable master/child assignment architecture.,Architecture maître/enfant réutilisable pour l’affectation.,Arquitectura reutilizable maestro/hijo para asignaciones.
+localization-automation,highlights,Configuration-driven workflows with shared operational data.,Flux pilotés par configuration et données opérationnelles partagées.,Flujos basados en configuración y datos operativos compartidos.
+localization-automation,highlights,Availability-aware allocation and workload-routing logic.,Allocation et répartition de charge tenant compte des disponibilités.,Lógica de asignación y distribución de carga basada en disponibilidad.
+localization-automation,highlights,"Cross-system tracking, status synchronization, and reporting.","Suivi intersystèmes, synchronisation des statuts et rapports.","Seguimiento entre sistemas, sincronización de estados y reportes."
+sales-redating,flow,User request,Demande utilisateur,Solicitud del usuario
+sales-redating,flow,Eligibility validation,Validation,Validación de elegibilidad
+sales-redating,flow,Preview & confirmation,Aperçu et confirmation,Vista previa y confirmación
+sales-redating,flow,ERP update,Mise à jour ERP,Actualización del ERP
+sales-redating,flow,Audit & report,Audit et rapport,Auditoría y reporte
+sales-redating,contribution,"Designed the end-to-end architecture across Copilot Studio, validation, execution, Dataverse logging, and email reporting.","Conception de l’architecture de bout en bout entre Copilot Studio, validation, exécution, journalisation Dataverse et courriel.","Diseñé la arquitectura de extremo a extremo entre Copilot Studio, validación, ejecución, registro en Dataverse y reportes por correo."
+sales-redating,contribution,Developed the conversational experience and Power Automate orchestration.,Développement de l’expérience conversationnelle et de l’orchestration Power Automate.,Desarrollé la experiencia conversacional y la orquestación con Power Automate.
+sales-redating,contribution,Adapted and deployed the solution to the client ERP configuration in pre-production.,Adaptation et déploiement de la solution à la configuration ERP du client en préproduction.,Adapté y desplegué la solución según la configuración ERP del cliente en preproducción.
+sales-redating,contribution,Added asynchronous processing and notification for large orders.,Ajout du traitement asynchrone et des notifications pour les commandes volumineuses.,Agregué procesamiento asíncrono y notificaciones para pedidos de gran volumen.
+sales-redating,highlights,Conversational layer separated from deterministic validation and execution.,Séparation de la conversation et de la logique déterministe de validation/exécution.,Separación entre la capa conversacional y la lógica determinista de validación y ejecución.
+sales-redating,highlights,Header- and line-level updates based on eligibility.,Mises à jour au niveau de l’en-tête et des lignes selon l’admissibilité.,Actualizaciones a nivel de cabecera y línea según elegibilidad.
+sales-redating,highlights,"Structured validation of status, shipment state, calendars, and policy constraints.","Validation structurée du statut, de l’expédition, des calendriers et des règles.","Validación estructurada de estado, envío, calendarios y restricciones de políticas."
+sales-redating,highlights,Asynchronous processing for high-volume orders.,Traitement asynchrone pour les commandes volumineuses.,Procesamiento asíncrono para pedidos de gran volumen.
+sales-redating,highlights,"Audit records capture prior/new values, user, time, result, and failure reason.","Audit avec ancienne/nouvelle valeur, utilisateur, heure, résultat et motif d’échec.","Registros de auditoría con valores anterior/nuevo, usuario, hora, resultado y motivo de error."
+offline-quotation,flow,ERP reference export,Export de références ERP,Exportación de referencias del ERP
+offline-quotation,flow,Dataverse sync,Synchronisation Dataverse,Sincronización con Dataverse
+offline-quotation,flow,Offline mobile capture,Saisie mobile hors ligne,Captura móvil sin conexión
+offline-quotation,flow,Reconnect & synchronize,Reconnexion et synchronisation,Reconexión y sincronización
+offline-quotation,flow,ERP import file,Fichier d’import ERP,Archivo de importación al ERP
+offline-quotation,contribution,Led functional and technical scoping through workshops and stakeholder discussions.,Pilotage du cadrage fonctionnel et technique avec ateliers et parties prenantes.,Lideré el alcance funcional y técnico mediante talleres y conversaciones con las partes interesadas.
+offline-quotation,contribution,"Produced requirements, fit-gap analysis, architecture, data model, integration contract, risks, and screen annexes.","Production des exigences, analyse fit-gap, architecture, modèle de données, contrat d’intégration, risques et annexes d’écrans.","Produje requisitos, análisis fit-gap, arquitectura, modelo de datos, contrato de integración, riesgos y anexos de pantallas."
+offline-quotation,contribution,"Designed the target architecture using Power Apps, Dataverse offline, Power Automate, SharePoint, and ERP file exchange.","Conception de l’architecture cible avec Power Apps, Dataverse hors ligne, Power Automate, SharePoint et échanges de fichiers ERP.","Diseñé la arquitectura objetivo con Power Apps, Dataverse offline, Power Automate, SharePoint e intercambio de archivos con el ERP."
+offline-quotation,contribution,"Defined ALM, licensing, device, security, ownership, and service-account prerequisites.","Définition des prérequis ALM, licences, appareils, sécurité, responsabilités et comptes de service.","Definí prerrequisitos de ALM, licenciamiento, dispositivos, seguridad, propiedad y cuentas de servicio."
+offline-quotation,highlights,Offline-first architecture designed around Dataverse mobile constraints.,Architecture hors ligne conçue selon les contraintes mobiles de Dataverse.,Arquitectura offline-first diseñada alrededor de las restricciones móviles de Dataverse.
+offline-quotation,highlights,Normalized data model avoids excessive variant synchronization.,Modèle normalisé évitant la synchronisation excessive des variantes.,Modelo de datos normalizado para evitar sincronización excesiva de variantes.
+offline-quotation,highlights,"Explicit CSV integration contract with keys, idempotence, relationships, and error handling.","Contrat CSV explicite avec clés, idempotence, relations et gestion des erreurs.","Contrato de integración CSV explícito con claves, idempotencia, relaciones y manejo de errores."
+offline-quotation,highlights,Application-generated unique identifiers support reliable relationships and imports.,Identifiants uniques générés par l’application pour fiabiliser relations et imports.,Identificadores únicos generados por la aplicación para relaciones e importaciones confiables.
+offline-quotation,highlights,Clear boundary between Power Platform scope and ERP-side validation/import ownership.,Frontière claire entre Power Platform et les responsabilités de validation/import côté ERP.,Límite claro entre el alcance de Power Platform y la validación/importación del lado del ERP.
+erp-planning,flow,ERP data,Données ERP,Datos del ERP
+erp-planning,flow,Transform & batch,Transformation et lots,Transformación y lotes
+erp-planning,flow,API management,Gestion d’API,Administración de API
+erp-planning,flow,Planning system,Système de planification,Sistema de planificación
+erp-planning,flow,Inbound update & logs,Retour et journaux,Actualización entrante y logs
+erp-planning,contribution,Reconstructed the technical architecture of the existing production solution.,Reconstruction de l’architecture technique de la solution de production existante.,Reconstruí la arquitectura técnica de la solución de producción existente.
+erp-planning,contribution,"Produced functional/technical design covering flows, tables, environment variables, connections, APIs, directions, and errors.","Production d’une conception fonctionnelle/technique couvrant flux, tables, variables, connexions, API, directions et erreurs.","Produje el diseño funcional y técnico de flujos, tablas, variables de entorno, conexiones, API, direcciones y errores."
+erp-planning,contribution,Corrected a high-volume flow with batch processing to reduce service-limit pressure.,Correction d’un flux volumineux par traitement en lots afin de réduire la pression sur les limites de service.,Corregí un flujo de alto volumen mediante procesamiento por lotes para reducir la presión sobre los límites del servicio.
+erp-planning,contribution,"Investigated recurring failures, solution layering, duplicate ownership, deployment practices, and incomplete error handling.","Analyse des défaillances récurrentes, des couches de solution, de la propriété des composants, des déploiements et de la gestion d’erreurs.","Investigué fallas recurrentes, capas de solución, propiedad duplicada, prácticas de despliegue y manejo incompleto de errores."
+erp-planning,highlights,Five-flow pattern covering four outbound syncs and one inbound update process.,Modèle à cinq flux : quatre synchronisations sortantes et une mise à jour entrante.,Patrón de cinco flujos: cuatro sincronizaciones salientes y un proceso de actualización entrante.
+erp-planning,highlights,"Batching, pagination, chunking, and concurrency tuning for volume.","Traitement en lots, pagination, découpage et réglage de concurrence.","Procesamiento por lotes, paginación, fragmentación y ajuste de concurrencia para manejar volumen."
+erp-planning,highlights,Bidirectional synchronization through REST APIs and virtual entities.,Synchronisation bidirectionnelle par API REST et entités virtuelles.,Sincronización bidireccional mediante API REST y entidades virtuales.
+erp-planning,highlights,Record-level logging and error capture for inbound updates.,Journalisation et capture d’erreurs au niveau de l’enregistrement.,Registro y captura de errores a nivel de registro para actualizaciones entrantes.
+erp-planning,highlights,"ALM/governance assessment of managed layers, duplication, and technical debt.","Évaluation ALM/gouvernance : couches gérées, duplication et dette technique.","Evaluación de ALM y gobernanza sobre capas administradas, duplicación y deuda técnica."
+product-process,flow,Power Apps request,Demande Power Apps,Solicitud en Power Apps
+product-process,flow,SharePoint structure,Structure SharePoint,Estructura en SharePoint
+product-process,flow,Automation & metadata,Automatisation et métadonnées,Automatización y metadatos
+product-process,flow,Reminders,Rappels,Recordatorios
+product-process,flow,Power BI reporting,Rapports Power BI,Reportes en Power BI
+product-process,contribution,Diagnosed missing records caused by SharePoint race conditions and immediate metadata/rename operations.,Diagnostic de dossiers manquants causés par des conditions de concurrence SharePoint et des opérations immédiates de métadonnées/renommage.,Diagnostiqué registros faltantes causados por condiciones de carrera en SharePoint y operaciones inmediatas de metadatos o cambio de nombre.
+product-process,contribution,Investigated reminder failures caused by unsupported special characters.,Analyse d’échecs de rappels liés à des caractères spéciaux non pris en charge.,Investigué fallas de recordatorios causadas por caracteres especiales no compatibles.
+product-process,contribution,"Proposed minimal and robust remediation options, including delays and sequential processing.","Proposition d’options de correction minimales et robustes, dont délais et traitement séquentiel.","Propuse opciones de remediación mínimas y robustas, incluidos retrasos y procesamiento secuencial."
+product-process,contribution,"Assessed Power BI source relationships, data quality, duration logic, filters, and reporting structure.","Évaluation des relations de données Power BI, de la qualité des données, des durées, des filtres et de la structure des rapports.","Evalué relaciones de origen en Power BI, calidad de datos, lógica de duración, filtros y estructura de reportes."
+product-process,contribution,"Supported development, QA, and production delivery planning.","Soutien à la planification des livraisons en développement, QA et production.","Apoyé la planificación de entregas en desarrollo, QA y producción."
+product-process,highlights,Root-cause analysis of SharePoint race conditions.,Analyse de cause racine de conditions de concurrence SharePoint.,Análisis de causa raíz de condiciones de carrera en SharePoint.
+product-process,highlights,Parallel vs. sequential processing strategies for reliability.,Comparaison des traitements parallèle et séquentiel pour la fiabilité.,Comparación de procesamiento paralelo y secuencial para mejorar confiabilidad.
+product-process,highlights,Input-validation hardening for downstream queries.,Renforcement de la validation des entrées pour les requêtes en aval.,Fortalecimiento de validaciones de entrada para consultas posteriores.
+product-process,highlights,"Power BI assessment spanning cleansing, relationships, measures, and user experience.","Évaluation Power BI : nettoyage, relations, mesures et expérience utilisateur.","Evaluación de Power BI en limpieza, relaciones, medidas y experiencia de usuario."
+product-process,highlights,Environment-based ALM and controlled deployment planning.,ALM par environnements et planification contrôlée des déploiements.,ALM basado en entornos y planificación controlada de despliegues.
+authorized-personnel,flow,Project/event record,Projet/événement,Registro de proyecto o evento
+authorized-personnel,flow,Linked personnel,Personnel lié,Personal vinculado
+authorized-personnel,flow,Operational updates,Mises à jour,Actualizaciones operativas
+authorized-personnel,flow,Retention rule,Règle de rétention,Regla de retención
+authorized-personnel,flow,Automated cleanup,Nettoyage automatisé,Limpieza automatizada
+authorized-personnel,contribution,Took responsibility for an existing application and prepared it for QA.,Prise en charge d’une application existante et préparation pour l’assurance qualité.,Asumí la responsabilidad de una aplicación existente y la preparé para QA.
+authorized-personnel,contribution,Configured a parental one-to-many Dataverse relationship.,Configuration d’une relation parentale un-à-plusieurs dans Dataverse.,Configuré una relación parental uno-a-muchos en Dataverse.
+authorized-personnel,contribution,Developed automated retention cleanup for inactive records.,Développement du nettoyage automatisé des dossiers inactifs selon la rétention.,Desarrollé la limpieza automatizada por retención para registros inactivos.
+authorized-personnel,contribution,Supported QA deployment plus licensing and security-group prerequisites.,Soutien au déploiement QA ainsi qu’aux prérequis de licences et groupes de sécurité.,Apoyé el despliegue a QA y los prerrequisitos de licenciamiento y grupos de seguridad.
+authorized-personnel,highlights,Parental relationship behavior for dependent records.,Comportement de relation parentale pour les dossiers dépendants.,Comportamiento de relación parental para registros dependientes.
+authorized-personnel,highlights,Automated retention cleanup based on status and elapsed time.,Nettoyage de rétention automatisé selon le statut et le temps écoulé.,Limpieza automatizada basada en estado y tiempo transcurrido.
+authorized-personnel,highlights,QA deployment with security and licensing coordination.,Déploiement QA avec coordination sécurité/licences.,Despliegue a QA con coordinación de seguridad y licencias.
+authorized-personnel,highlights,Operational hardening of an existing application.,Durcissement opérationnel d’une application existante.,Fortalecimiento operativo de una aplicación existente.
+marketing-intake,flow,Form submission,Soumission du formulaire,Envío del formulario
+marketing-intake,flow,Business-unit routing,Routage par unité,Enrutamiento por unidad de negocio
+marketing-intake,flow,SharePoint record,Dossier SharePoint,Registro en SharePoint
+marketing-intake,flow,Owner notification,Notification,Notificación al responsable
+marketing-intake,flow,Status updates,Mises à jour de statut,Actualizaciones de estado
+marketing-intake,contribution,Designed and developed the end-to-end solution.,Conception et développement de la solution de bout en bout.,Diseñé y desarrollé la solución de extremo a extremo.
+marketing-intake,contribution,Created the request list and business-unit routing matrix.,Création de la liste de demandes et de la matrice de routage par unité d’affaires.,Creé la lista de solicitudes y la matriz de enrutamiento por unidad de negocio.
+marketing-intake,contribution,Built creation and lifecycle-notification flows.,Développement des flux de création et de notification du cycle de vie.,Construí los flujos de creación y notificación durante el ciclo de vida.
+marketing-intake,contribution,"Added dynamic recipients, try/catch-style error handling, bilingual documentation, and service-account transition planning.","Ajout de destinataires dynamiques, gestion d’erreurs de type try/catch, documentation bilingue et planification du passage à un compte de service.","Agregué destinatarios dinámicos, manejo de errores tipo try/catch, documentación bilingüe y planificación de transición a una cuenta de servicio."
+marketing-intake,highlights,Metadata-driven routing through a maintainable matrix.,Routage piloté par métadonnées via une matrice maintenable.,Enrutamiento basado en metadatos mediante una matriz mantenible.
+marketing-intake,highlights,Two-flow architecture separating intake from lifecycle updates.,Architecture à deux flux séparant l’entrée et les mises à jour du cycle de vie.,Arquitectura de dos flujos que separa la recepción de las actualizaciones del ciclo de vida.
+marketing-intake,highlights,Dynamic recipient construction and filtering.,Construction et filtrage dynamiques des destinataires.,Construcción y filtrado dinámico de destinatarios.
+marketing-intake,highlights,Structured error handling with failure notifications.,Gestion structurée des erreurs avec avis d’échec.,Manejo estructurado de errores con notificaciones de falla.
+documentation-suite,flow,Approved project information,Sources approuvées,Material de certificación aprobado
+documentation-suite,flow,Structured generation,Génération structurée,Generación estructurada
+documentation-suite,flow,Linked identifiers,Identifiants liés,Identificadores vinculados
+documentation-suite,flow,Delivery dossier,Dossier de livraison,Expediente de entrega
+documentation-suite,flow,Client-facing gate,Filtre client,Filtro para contenido del cliente
+documentation-suite,contribution,Designed the lifecycle structure and reusable prompt architecture.,Conception de la structure du cycle de vie et de l’architecture de prompts réutilisable.,Diseñé la estructura del ciclo de vida y la arquitectura reutilizable de prompts.
+documentation-suite,contribution,Authored twelve internal-delivery prompts and five client-facing prompts.,Rédaction de douze prompts internes et cinq prompts destinés au client.,Redacté doce prompts para documentación interna y cinco prompts orientados a clientes.
+documentation-suite,contribution,"Defined dependency chains and identifiers connecting requirements, design, tests, deployment, and release content.","Définition des dépendances et identifiants reliant exigences, conception, tests, déploiement et communication de version.","Definí cadenas de dependencia e identificadores que conectan requisitos, diseño, pruebas, despliegue y contenido de versiones."
+documentation-suite,contribution,Added audience/confidentiality gates and bilingual guidance.,Ajout de contrôles d’audience/confidentialité et de guides bilingues.,"Agregué controles por audiencia y confidencialidad, además de orientación bilingüe."
+documentation-suite,highlights,Traceable document pipeline with linked identifiers.,Chaîne documentaire traçable avec identifiants liés.,Canal de documentos trazable con identificadores vinculados.
+documentation-suite,highlights,Dependency-aware prompts that constrain downstream invention.,Prompts conscients des dépendances limitant les inventions en aval.,Prompts conscientes de dependencias que limitan invenciones en artefactos posteriores.
+documentation-suite,highlights,Separate internal and client-facing documentation paths.,Parcours documentaire distinct pour l’interne et le client.,Rutas separadas para documentación interna y para clientes.
+documentation-suite,highlights,Audience/confidentiality gate for safe content transformation.,Filtre d’audience/confidentialité pour transformer le contenu de façon sécuritaire.,Control de audiencia y confidencialidad para transformar contenido de manera segura.
+documentation-suite,highlights,Reusable architecture for new and reconstructed solutions.,Architecture réutilisable pour solutions nouvelles ou reconstruites.,Arquitectura reutilizable para soluciones nuevas o reconstruidas.
+bank-payment,flow,ERP payment file,Fichier de paiement ERP,Archivo de pago del ERP
+bank-payment,flow,Power Automate,Power Automate,Power Automate
+bank-payment,flow,Secure SFTP transfer,Transfert SFTP sécurisé,Transferencia SFTP segura
+bank-payment,flow,Banking workflow,Processus bancaire,Flujo bancario
+bank-payment,flow,Status & exceptions,Statuts et exceptions,Estados y excepciones
+bank-payment,flow,Operations,Opérations,Operaciones
+bank-payment,contribution,Took over the integration during delivery and stabilized the in-flight implementation.,Reprise et stabilisation de l’intégration en cours de livraison.,Asumí la integración durante la entrega y estabilicé la implementación en curso.
+bank-payment,contribution,Designed and hardened the secure transfer process.,Conception et durcissement du processus de transfert sécurisé.,Diseñé y reforcé el proceso de transferencia segura.
+bank-payment,contribution,Coordinated final testing with client and banking stakeholders.,Coordination des essais finaux avec les parties prenantes client et bancaire.,Coordiné las pruebas finales con el cliente y las partes interesadas del banco.
+bank-payment,contribution,Supported redeployment through a designated service account.,Soutien au redéploiement au moyen d’un compte de service désigné.,Apoyé el redespliegue mediante una cuenta de servicio designada.
+bank-payment,contribution,Deployed to production and transferred operational knowledge.,Déploiement en production et transfert des connaissances opérationnelles.,Desplegué la solución en producción y transferí conocimiento operativo.
+bank-payment,highlights,Secure file-transfer orchestration.,Orchestration de transfert de fichiers sécurisé.,Orquestación de transferencia segura de archivos.
+bank-payment,highlights,Recovery and stabilization of an in-flight solution.,Reprise et stabilisation d’une solution en cours.,Recuperación y estabilización de una solución en curso.
+bank-payment,highlights,Service-account deployment and connection ownership.,Déploiement par compte de service et propriété des connexions.,Despliegue con cuenta de servicio y propiedad de conexiones.
+bank-payment,highlights,Production coordination and operational handover.,Coordination de production et transfert opérationnel.,Coordinación de producción y transferencia operativa.
+hr-intake,flow,Employee submission,Soumission employé,Envío del empleado
+hr-intake,flow,Power Automate,Power Automate,Power Automate
+hr-intake,flow,Restricted SharePoint,SharePoint restreint,SharePoint restringido
+hr-intake,flow,HR notification,Avis RH,Notificación a RR. HH.
+hr-intake,flow,Authorized review,Révision autorisée,Revisión autorizada
+hr-intake,contribution,Evaluated Microsoft Lists and Microsoft Forms patterns with Power Automate and SharePoint.,Évaluation de modèles Microsoft Lists et Microsoft Forms avec Power Automate et SharePoint.,Evalué patrones con Microsoft Lists y Microsoft Forms usando Power Automate y SharePoint.
+hr-intake,contribution,Built and tested an initial form/list implementation.,Création et test d’une première implémentation formulaire/liste.,Construí y probé una implementación inicial con formulario y lista.
+hr-intake,contribution,Identified anonymous external file-upload constraints early.,Détection précoce des limites du téléversement externe anonyme.,Identifiqué temprano las restricciones de carga anónima de archivos externos.
+hr-intake,contribution,"Proposed authenticated, SharePoint file-request, and controlled email alternatives.","Proposition d’options authentifiées, de demandes de fichiers SharePoint et de courriels contrôlés.","Propuse alternativas autenticadas, solicitudes de archivos de SharePoint y correo controlado."
+hr-intake,contribution,"Defined restricted storage, notification, and access requirements.","Définition des exigences de stockage restreint, notification et accès.","Definí requisitos de almacenamiento restringido, notificaciones y acceso."
+hr-intake,highlights,Security-focused assessment of authenticated vs. external submission patterns.,Évaluation de sécurité des modèles authentifiés et externes.,Evaluación de seguridad entre patrones autenticados y envíos externos.
+hr-intake,highlights,Restricted storage and access design for sensitive documents.,Conception du stockage et des accès restreints pour documents sensibles.,Diseño de almacenamiento y acceso restringidos para documentos sensibles.
+hr-intake,highlights,Automated notification pattern.,Modèle de notification automatisée.,Patrón de notificación automatizada.
+hr-intake,highlights,Material platform constraint identified before wider deployment.,Contrainte importante de plateforme identifiée avant un déploiement plus large.,Identificación de una limitación importante de la plataforma antes de un despliegue más amplio.
+meeting-transcripts,flow,Microsoft Graph notification,Notification Microsoft Graph,Notificación de Microsoft Graph
+meeting-transcripts,flow,Eligibility & classification,Admissibilité et classification,Elegibilidad y clasificación
+meeting-transcripts,flow,Transcript retrieval,Récupération de la transcription,Recuperación de transcripción
+meeting-transcripts,flow,SharePoint storage,Stockage SharePoint,Almacenamiento en SharePoint
+meeting-transcripts,flow,Dataverse record,Dossier Dataverse,Registro en Dataverse
+meeting-transcripts,flow,Admin monitoring,Surveillance administrative,Monitoreo administrativo
+meeting-transcripts,contribution,Designed the functional and technical architecture.,Conception de l’architecture fonctionnelle et technique.,Diseñé la arquitectura funcional y técnica.
+meeting-transcripts,contribution,"Developed the capture, eligibility, classification, storage, and administration patterns.","Développement des modèles de capture, admissibilité, classification, stockage et administration.","Desarrollé los patrones de captura, elegibilidad, clasificación, almacenamiento y administración."
+meeting-transcripts,contribution,"Defined the Dataverse data model, security model, monitoring approach, and deployment structure.","Définition du modèle Dataverse, de la sécurité, de la surveillance et de la structure de déploiement.","Definí el modelo de datos de Dataverse, el modelo de seguridad, el enfoque de monitoreo y la estructura de despliegue."
+meeting-transcripts,contribution,Designed Microsoft Graph webhook and subscription-lifecycle integration.,Conception de l’intégration Microsoft Graph par webhook et du cycle de vie des abonnements.,Diseñé la integración de webhooks de Microsoft Graph y el ciclo de vida de suscripciones.
+meeting-transcripts,contribution,"Produced the end-to-end requirements, design, architecture, construction, showcase, and executive documentation.","Production des exigences, conceptions, architecture, guide de construction, démonstration et synthèse exécutive.","Produje requisitos, diseño, arquitectura, guía de construcción, showcase y documentación ejecutiva de extremo a extremo."
+meeting-transcripts,highlights,Event-driven capture through Microsoft Graph notifications.,Capture événementielle par notifications Microsoft Graph.,Captura basada en eventos mediante notificaciones de Microsoft Graph.
+meeting-transcripts,highlights,Configurable classification using participant domains and meeting signals.,Classification configurable selon les domaines des participants et les signaux de réunion.,Clasificación configurable usando dominios de participantes y señales de la reunión.
+meeting-transcripts,highlights,Duplicate prevention with centralized operational records.,Prévention des doublons avec dossiers opérationnels centralisés.,Prevención de duplicados con registros operativos centralizados.
+meeting-transcripts,highlights,Role-based model-driven administration experience.,Expérience d’administration model-driven avec accès selon les rôles.,Experiencia administrativa model-driven con acceso por roles.
+meeting-transcripts,highlights,Tenant-portable architecture with managed promotion guidance.,Architecture portable entre locataires avec lignes directrices de promotion gérée.,Arquitectura portable entre tenants con guía de promoción administrada.
+proposal-generator,flow,Engagement inputs,Données de l’engagement,Datos del engagement
+proposal-generator,flow,Structured research,Recherche structurée,Investigación estructurada
+proposal-generator,flow,Approval gate,Porte d’approbation,Control de aprobación
+proposal-generator,flow,Deal sheet,Fiche financière,Hoja financiera
+proposal-generator,flow,Proposal deck,Présentation,Presentación de propuesta
+proposal-generator,flow,Quality report,Rapport qualité,Informe de calidad
+proposal-generator,contribution,Designed and developed the end-to-end orchestrator and reusable skill package.,Conception et développement de l’orchestrateur de bout en bout et du package réutilisable.,Diseñé y desarrollé el orquestador de extremo a extremo y el paquete reutilizable de habilidades.
+proposal-generator,contribution,"Defined multi-step execution, approval gates, and persisted state.","Définition de l’exécution multiétapes, des portes d’approbation et de l’état persistant.","Definí la ejecución en múltiples pasos, controles de aprobación y estado persistente."
+proposal-generator,contribution,Established cross-artifact consistency rules with the financial workbook as the pricing source of truth.,Mise en place de règles de cohérence interlivrables avec le classeur financier comme source de vérité des prix.,"Establecí reglas de consistencia entre artefactos, con el libro financiero como fuente única de verdad para precios."
+proposal-generator,contribution,"Added validation scripts, smoke tests, workbook hardening, partial-failure recovery, branding rules, and visual options.","Ajout de scripts de validation, tests de fumée, durcissement des classeurs, reprise après échec partiel, règles de marque et options visuelles.","Agregué scripts de validación, smoke tests, endurecimiento del libro, recuperación ante fallas parciales, reglas de marca y opciones visuales."
+proposal-generator,contribution,Created reusable proposal templates and reference guides for other consultants.,Création de modèles de proposition et guides réutilisables pour d’autres consultants.,Creé plantillas reutilizables de propuestas y guías de referencia para otros consultores.
+proposal-generator,highlights,Stateful orchestration across dependent artifacts.,Orchestration avec état entre livrables dépendants.,Orquestación con estado entre artefactos dependientes.
+proposal-generator,highlights,Financial single-source-of-truth pattern.,Modèle de source financière unique.,Patrón de fuente financiera única de verdad.
+proposal-generator,highlights,Automated validation and smoke-testing utilities.,Utilitaires automatisés de validation et tests de fumée.,Utilidades automatizadas de validación y smoke testing.
+proposal-generator,highlights,Partial-failure recovery and resumable execution.,Reprise après échec partiel et exécution reprenable.,Recuperación ante fallas parciales y ejecución reanudable.
+proposal-generator,highlights,Configurable engagement and visual directions.,Paramétrage du type d’engagement et de la direction visuelle.,Opciones configurables de engagement y dirección visual.
+study-guide,flow,Certification scope,Portée de certification,Alcance de la certificación
+study-guide,flow,Project information,Sources,Material de certificación
+study-guide,flow,Structured learning content,Contenu structuré,Contenido de aprendizaje estructurado
+study-guide,flow,Interactive companion,Compagnon interactif,Compañero interactivo
+study-guide,flow,Practice & references,Pratique et références,Práctica y referencias
+study-guide,contribution,Designed the study-companion experience and structured learning artifacts.,Conception de l’expérience d’étude et des artefacts d’apprentissage structurés.,Diseñé la experiencia de estudio y los artefactos de aprendizaje estructurado.
+study-guide,contribution,Organized content by certification domain and expanded areas where available walkthroughs were incomplete.,Organisation du contenu par domaine de certification et enrichissement des sections incomplètes des sources.,Organicé el contenido por dominio de certificación y amplié las áreas donde los recorridos disponibles estaban incompletos.
+study-guide,contribution,"Produced interactive HTML materials with navigation, definitions, practice content, and official learning links.","Production de contenus HTML interactifs avec navigation, définitions, exercices et liens d’apprentissage officiels.","Produje materiales HTML interactivos con navegación, definiciones, práctica y enlaces oficiales de aprendizaje."
+study-guide,highlights,Domain-aligned content architecture.,Architecture de contenu alignée sur les domaines.,Arquitectura de contenido alineada con dominios del examen.
+study-guide,highlights,Interactive study and reference experience.,Expérience interactive d’étude et de référence.,Experiencia interactiva de estudio y consulta.
+study-guide,highlights,Consolidation of walkthrough material and official documentation.,Consolidation des parcours et de la documentation officielle.,Consolidación de material guiado y documentación oficial.
+study-guide,highlights,Reusable pattern across certification paths.,Modèle réutilisable pour plusieurs parcours de certification.,Patrón reutilizable entre distintas rutas de certificación.
+project-status-agent,flow,Project data,Données projet,Datos del proyecto
+project-status-agent,flow,Power BI semantic model,Modèle sémantique Power BI,Modelo semántico de Power BI
+project-status-agent,flow,Fabric Data Agent,Agent de données Fabric,Fabric Data Agent
+project-status-agent,flow,Grounded questions,Questions fondées,Preguntas basadas en datos
+project-status-agent,flow,Status insight,Analyse de statut,Análisis de estado
+project-status-agent,flow,Executive artifact,Livrable exécutif,Artefacto ejecutivo
+project-status-agent,contribution,"Helped define business questions, response variants, output fields, and compact response formats.","Contribution à la définition des questions d’affaires, variantes de réponse, champs attendus et formats compacts.","Ayudé a definir preguntas de negocio, variantes de respuesta, campos de salida y formatos compactos."
+project-status-agent,contribution,Contributed to semantic-model preparation and AI/Data Agent configuration.,Contribution à la préparation du modèle sémantique et à la configuration de l’agent IA/données.,Contribuí a la preparación del modelo semántico y a la configuración del agente de IA/datos.
+project-status-agent,contribution,Produced an AI-readiness assessment and model-configuration guidance.,Production d’une évaluation de préparation à l’IA et de recommandations de configuration.,Produje una evaluación de preparación para IA y recomendaciones de configuración del modelo.
+project-status-agent,contribution,Developed sample executive project-status outputs from project cockpit data.,Création d’exemples de statuts exécutifs à partir des données de pilotage projet.,Desarrollé ejemplos de reportes ejecutivos de estado a partir de datos del cockpit de proyectos.
+project-status-agent,highlights,Natural-language questions grounded in governed project data.,Questions en langage naturel fondées sur des données projet gouvernées.,Preguntas en lenguaje natural basadas en datos de proyecto gobernados.
+project-status-agent,highlights,"Answer schemas for delivery, health, risk, scope, schedule, and budget.","Schémas de réponse pour livraison, santé, risques, portée, échéancier et budget.","Esquemas de respuesta para entrega, salud, riesgo, alcance, cronograma y presupuesto."
+project-status-agent,highlights,Semantic-model AI-readiness assessment.,Évaluation de préparation du modèle sémantique à l’IA.,Evaluación de preparación para IA del modelo semántico.
+project-status-agent,highlights,Combination of conversational insight and artifact generation.,Combinaison d’analyse conversationnelle et de génération de livrables.,Combinación de análisis conversacional y generación de artefactos.
+cv-generator,flow,Mandate inputs,Sources de mandats,Información del mandato
+cv-generator,flow,Research & gap analysis,Recherche et écarts,Investigación y análisis de brechas
+cv-generator,flow,User validation,Validation utilisateur,Validación del usuario
+cv-generator,flow,Detailed Word document,Document Word détaillé,Documento Word detallado
+cv-generator,flow,Validated reference,Source validée,Referencia validada
+cv-generator,flow,PowerPoint one-pager,Profil PowerPoint,PowerPoint de una página
+cv-generator,contribution,Designed the generation and validation workflow.,Conception du flux de génération et de validation.,Diseñé el flujo de generación y validación.
+cv-generator,contribution,Authored detailed-CV and one-page generation protocols.,Rédaction des protocoles de génération du CV détaillé et du profil d’une page.,Redacté los protocolos de generación del CV detallado y del perfil de una página.
+cv-generator,contribution,Created Word and PowerPoint templates with structured placeholders.,Création de modèles Word et PowerPoint avec espaces réservés structurés.,Creé plantillas Word y PowerPoint con marcadores estructurados.
+cv-generator,contribution,"Defined rules for mission naming, chronology, roles, project scope, confidentiality, and consistency.","Définition des règles de nommage des mandats, chronologie, rôles, portée, confidentialité et cohérence.","Definí reglas para nombres de misiones, cronología, roles, alcance, confidencialidad y consistencia."
+cv-generator,contribution,Produced bilingual interactive guides and quality-control checklists.,Production de guides interactifs bilingues et listes de contrôle qualité.,Produje guías interactivas bilingües y listas de control de calidad.
+cv-generator,highlights,Human-in-the-loop hard stops before generation.,Arrêts obligatoires de validation humaine avant génération.,Puntos de control obligatorios con intervención humana antes de generar.
+cv-generator,highlights,Validated-reference pattern between detailed and condensed outputs.,Modèle de source autoritative entre livrables détaillé et condensé.,Patrón de referencia validada entre versiones detallada y resumida.
+cv-generator,highlights,Confidentiality filtering and anonymization controls.,Filtres de confidentialité et contrôles d’anonymisation.,Filtros de confidencialidad y controles de anonimización.
+cv-generator,highlights,Template-token validation and rendered-output inspection.,Validation des jetons de modèle et inspection du rendu.,Validación de tokens de plantilla e inspección del resultado renderizado.
+cv-generator,highlights,Bilingual reusable workflow.,Flux bilingue réutilisable.,Flujo bilingüe reutilizable.
+assessment-scenarios,flow,Role or competency,Rôle ou compétence,Rol o competencia
+assessment-scenarios,flow,Agent interpretation,Interprétation par l’agent,Interpretación del agente
+assessment-scenarios,flow,Scenario context,Contexte du scénario,Contexto del escenario
+assessment-scenarios,flow,Candidate challenge,Défi candidat,Reto para el candidato
+assessment-scenarios,flow,Evaluation criteria,Critères d’évaluation,Criterios de evaluación
+assessment-scenarios,contribution,Designed and built the Copilot Studio agent.,Conception et développement de l’agent Copilot Studio.,Diseñé y construí el agente en Copilot Studio.
+assessment-scenarios,contribution,Defined the reusable scenario structure and assessment criteria.,Définition de la structure réutilisable des scénarios et critères d’évaluation.,Definí una estructura reutilizable de escenarios y criterios de evaluación.
+assessment-scenarios,contribution,Configured internal sharing and access considerations.,Configuration du partage interne et considérations d’accès.,Configuré consideraciones de acceso y uso compartido interno.
+assessment-scenarios,contribution,Generated scenarios covering process optimization and agent-integration challenges.,Génération de scénarios sur l’optimisation des processus et l’intégration d’agents.,Generé escenarios sobre optimización de procesos y desafíos de integración de agentes.
+assessment-scenarios,highlights,Structured generation instead of unformatted question creation.,Génération structurée plutôt que questions non formatées.,Generación estructurada en lugar de preguntas sin formato.
+assessment-scenarios,highlights,Reusable scenario schema across business and technical competencies.,Schéma de scénario réutilisable pour compétences d’affaires et techniques.,Esquema reutilizable para competencias de negocio y técnicas.
+assessment-scenarios,highlights,Internal sharing and access considerations.,Considérations de partage et d’accès internes.,Consideraciones de acceso y uso compartido interno.
+m365-health-audit,flow,Microsoft 365 exports,Exports Microsoft 365,Exportaciones de Microsoft 365
+m365-health-audit,flow,Excel analysis,Analyse Excel,Análisis en Excel
+m365-health-audit,flow,KPI & risk evaluation,Évaluation KPI et risques,Evaluación de KPI y riesgos
+m365-health-audit,flow,Findings & recommendations,Constats et recommandations,Hallazgos y recomendaciones
+m365-health-audit,flow,Word report,Rapport Word,Informe Word
+m365-health-audit,flow,PowerPoint executive deck,Présentation PowerPoint,Presentación ejecutiva PowerPoint
+m365-health-audit,contribution,Designed the analysis and generation workflow.,Conception du flux d’analyse et de génération.,Diseñé el flujo de análisis y generación.
+m365-health-audit,contribution,"Defined audit structure, KPIs, risk matrix, findings, recommendations, and action-plan outputs.","Définition de la structure d’audit, KPI, matrice de risques, constats, recommandations et plan d’action.","Definí la estructura de auditoría, KPI, matriz de riesgos, hallazgos, recomendaciones y plan de acción."
+m365-health-audit,contribution,Created reusable Word and PowerPoint generation prompts and anonymized templates.,Création de prompts réutilisables pour Word et PowerPoint et de modèles anonymisés.,Creé prompts reutilizables para Word y PowerPoint junto con plantillas anonimizadas.
+m365-health-audit,contribution,Applied the framework to a real client audit and produced executive deliverables.,Application du cadre à un audit client réel et production des livrables exécutifs.,Apliqué el marco a una auditoría real de cliente y produje entregables ejecutivos.
+m365-health-audit,highlights,Repeatable data-to-report pipeline.,Pipeline répétable des données au rapport.,Pipeline repetible desde datos hasta reportes.
+m365-health-audit,highlights,Reusable anonymized templates.,Modèles anonymisés réutilisables.,Plantillas reutilizables y anonimizadas.
+m365-health-audit,highlights,Risk matrix and prioritized action plan.,Matrice de risques et plan d’action priorisé.,Matriz de riesgos y plan de acción priorizado.
+m365-health-audit,highlights,Separation of analysis data from client-facing narrative.,Séparation entre données d’analyse et narration destinée au client.,Separación entre datos de análisis y narrativa para el cliente.
+m365-health-audit,highlights,Executive and technical output formats.,Formats de sortie exécutifs et techniques.,Formatos de salida ejecutivos y técnicos.
+file-server-readiness,flow,TreeSize exports,Exports TreeSize,Exportaciones de TreeSize
+file-server-readiness,flow,Consolidated JSON,JSON consolidé,JSON consolidado
+file-server-readiness,flow,Health & blockers,Santé et blocages,Salud y bloqueadores
+file-server-readiness,flow,Migration readiness,Préparation migration,Preparación para migración
+file-server-readiness,flow,Word report,Rapport Word,Informe Word
+file-server-readiness,flow,PowerPoint presentation,Présentation PowerPoint,Presentación PowerPoint
+file-server-readiness,contribution,Designed the three-stage analysis and reporting pipeline.,Conception du pipeline d’analyse et de rapports en trois étapes.,Diseñé el pipeline de análisis y reporte en tres etapas.
+file-server-readiness,contribution,Authored the structured analysis process that converts TreeSize workbooks into an authoritative JSON dataset.,Conception du processus structuré transformant les classeurs TreeSize en jeu JSON autoritatif.,Redacté el proceso de análisis estructurado que convierte libros de TreeSize en un conjunto JSON autorizado.
+file-server-readiness,contribution,Authored Word and PowerPoint generation protocols.,Rédaction des protocoles de génération Word et PowerPoint.,Redacté los protocolos de generación para Word y PowerPoint.
+file-server-readiness,contribution,Created anonymization patterns for reusable report templates.,Création de modèles d’anonymisation pour des rapports réutilisables.,Creé patrones de anonimización para plantillas reutilizables.
+file-server-readiness,contribution,Applied the framework to an actual client environment.,Application du cadre à un environnement client réel.,Apliqué el marco a un entorno real de cliente.
+file-server-readiness,highlights,Multi-server consolidation into one validated JSON reference.,Consolidation multiserveur dans une référence JSON validée.,Consolidación de múltiples servidores en una única referencia JSON validada.
+file-server-readiness,highlights,Separation of analysis processing from presentation generation.,Séparation de l’analyse et de la génération de présentation.,Separación entre el procesamiento analítico y la generación de presentaciones.
+file-server-readiness,highlights,Migration-blocker and readiness analysis.,Analyse des obstacles et de la préparation à la migration.,Análisis de bloqueadores y preparación para migración.
+file-server-readiness,highlights,Reusable anonymized templates.,Modèles anonymisés réutilisables.,Plantillas reutilizables y anonimizadas.
+file-server-readiness,highlights,Executive and detailed narrative outputs.,Sorties narratives exécutives et détaillées.,Resultados narrativos ejecutivos y detallados.
+migration-scoping,flow,Source assessment,Évaluation des sources,Evaluación de fuentes
+migration-scoping,flow,Business & technical workshops,Ateliers affaires et techniques,Talleres de negocio y técnicos
+migration-scoping,flow,Decision matrix,Matrice de décision,Matriz de decisión
+migration-scoping,flow,Target architecture,Architecture cible,Arquitectura objetivo
+migration-scoping,flow,Client validation,Validation client,Validación del cliente
+migration-scoping,flow,Migration roadmap,Feuille de route,Hoja de ruta de migración
+migration-scoping,contribution,Designed and assembled the package structure.,Conception et assemblage de la structure du package.,Diseñé y ensamblé la estructura del paquete.
+migration-scoping,contribution,"Created audit and workshop guidance for environment analysis, target architecture, metadata, permissions, migration strategy, and prerequisites.","Création de guides d’audit et d’ateliers couvrant sources, architecture cible, métadonnées, permissions, stratégie et prérequis.","Creé guías de auditoría y talleres para análisis del entorno, arquitectura objetivo, metadatos, permisos, estrategia de migración y prerrequisitos."
+migration-scoping,contribution,Developed scoping and decision matrices.,Développement de matrices de cadrage et de décision.,Desarrollé matrices de alcance y decisión.
+migration-scoping,contribution,Produced client-facing brochure and presentation material.,Production d’une brochure et de présentations destinées aux clients.,Produje folletos y presentaciones orientados a clientes.
+migration-scoping,contribution,Aligned discovery outputs with downstream migration planning and implementation.,Alignement des résultats de découverte avec la planification et l’implantation de la migration.,Alineé los resultados del descubrimiento con la planificación e implementación posterior de la migración.
+migration-scoping,highlights,Repeatable workshop and decision framework.,Cadre répétable d’ateliers et de décisions.,Marco repetible para talleres y decisiones.
+migration-scoping,highlights,Traceability from discovery questions to migration decisions.,Traçabilité des questions de découverte aux décisions de migration.,Trazabilidad desde las preguntas de descubrimiento hasta las decisiones de migración.
+migration-scoping,highlights,"Combined business, information-architecture, security, and migration planning.","Planification combinée des affaires, architecture de l’information, sécurité et migration.","Planificación combinada de negocio, arquitectura de información, seguridad y migración."
+migration-scoping,highlights,Reusable client communications and matrices.,Communications client et matrices réutilisables.,Comunicaciones y matrices reutilizables para clientes.

@@ -1,0 +1,35 @@
+﻿name,category_id,platform
+Microsoft 365,platform,
+Power Platform,platform,
+Microsoft Fabric,platform,
+Dynamics 365 Finance & Operations,platform,
+Power Apps Canvas,pp,Power Platform
+Power Apps Model-Driven,pp,Power Platform
+Power Automate,pp,Power Platform
+Dataverse,pp,Power Platform
+Copilot Studio,pp,Power Platform
+Microsoft Copilot,pp,Microsoft 365
+Fabric Data Agent,pp,Microsoft Fabric
+Power BI,pp,Power Platform
+SharePoint,m365,Microsoft 365
+Microsoft Teams,m365,Microsoft 365
+OneDrive,m365,Microsoft 365
+Outlook,m365,Microsoft 365
+Excel,m365,Microsoft 365
+Word,m365,Microsoft 365
+PowerPoint,m365,Microsoft 365
+Microsoft Forms,m365,Microsoft 365
+Microsoft Lists,m365,Microsoft 365
+Adaptive Cards,m365,
+Microsoft Entra ID,m365,Microsoft 365
+Microsoft Graph,int,
+REST APIs,int,
+OData,int,
+Webhooks,int,
+SFTP,int,
+Azure API Management,int,
+JSON,lang,
+HTML,lang,
+CSV,lang,
+Plunet,ext,
+TreeSize,ext,
