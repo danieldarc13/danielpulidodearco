@@ -22,6 +22,7 @@ Microsoft Forms,m365,Microsoft 365
 Microsoft Lists,m365,Microsoft 365
 Adaptive Cards,m365,
 Microsoft Entra ID,m365,Microsoft 365
+Microsoft Purview,m365,Microsoft 365
 Microsoft Graph,int,
 REST APIs,int,
 OData,int,
@@ -31,5 +32,7 @@ Azure API Management,int,
 JSON,lang,
 HTML,lang,
 CSV,lang,
+PowerShell,lang,
 Plunet,ext,
 TreeSize,ext,
+PnP PowerShell,ext,
